@@ -1,0 +1,10 @@
+{
+  "name": "fin-integrity-example-node",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@fin-integrity/node": "^0.1.0",
+    "stripe": "^17.0.0"
+  }
+}
