@@ -1,11 +1,11 @@
 {
-  "name": "fin-integrity-example-express",
+  "name": "angela-example-express",
   "private": true,
   "type": "module",
   "scripts": { "start": "node app.js" },
   "dependencies": {
-    "@fin-integrity/node": "^0.1.0",
-    "@fin-integrity/express": "^0.1.0",
+    "@useangela/node": "^0.1.0",
+    "@useangela/express": "^0.1.0",
     "express": "^4.19.0",
     "stripe": "^17.0.0"
   }

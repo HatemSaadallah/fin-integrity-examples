@@ -1,10 +1,10 @@
 {
-  "name": "fin-integrity-example-nestjs",
+  "name": "angela-example-nestjs",
   "private": true,
   "scripts": { "build": "tsc" },
   "dependencies": {
-    "@fin-integrity/node": "^0.1.0",
-    "@fin-integrity/nestjs": "^0.1.0",
+    "@useangela/node": "^0.1.0",
+    "@useangela/nestjs": "^0.1.0",
     "@nestjs/common": "^10.0.0",
     "@nestjs/core": "^10.0.0",
     "reflect-metadata": "^0.2.0",

@@ -1,1 +1,1 @@
-fin-integrity>=0.1.0
+angela>=0.1.0

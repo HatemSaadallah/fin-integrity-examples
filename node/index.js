@@ -1,10 +1,10 @@
-// Plain Node.js example — @fin-integrity/node
-//   npm install && FIN_INTEGRITY_KEY=fi_sk_... STRIPE_KEY=sk_... node index.js
-import { init, instrumentStripe } from "@fin-integrity/node";
+// Plain Node.js example — @useangela/node
+//   npm install && ANGELA_KEY=ag_sk_... STRIPE_KEY=sk_... node index.js
+import { init, instrumentStripe } from "@useangela/node";
 import Stripe from "stripe";
 
 const fi = init({
-  apiKey: process.env.FIN_INTEGRITY_KEY,
+  apiKey: process.env.ANGELA_KEY,
   environment: "development",
 });
 

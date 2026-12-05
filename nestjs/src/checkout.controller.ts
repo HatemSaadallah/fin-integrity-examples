@@ -1,10 +1,10 @@
 import { Body, Controller, Post } from "@nestjs/common";
-import { FinIntegrityClient } from "@fin-integrity/node";
+import { AngelaClient } from "@useangela/node";
 
 @Controller("checkout")
 export class CheckoutController {
-  // The client is provided globally by FinIntegrityModule.forRoot().
-  constructor(private readonly fi: FinIntegrityClient) {}
+  // The client is provided globally by AngelaModule.forRoot().
+  constructor(private readonly fi: AngelaClient) {}
 
   @Post()
   async create(@Body() body: { reference: string; amountMinor: number; currency: string }) {

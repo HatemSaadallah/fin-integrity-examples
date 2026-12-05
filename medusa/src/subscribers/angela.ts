@@ -1,10 +1,10 @@
-// Medusa v2 example — @fin-integrity/medusa
-// A subscriber that mirrors captured payments and refunds into fin-integrity.
-import { init } from "@fin-integrity/node";
-import { captureMedusaPayment, captureMedusaRefund } from "@fin-integrity/medusa";
+// Medusa v2 example — @useangela/medusa
+// A subscriber that mirrors captured payments and refunds into angela.
+import { init } from "@useangela/node";
+import { captureMedusaPayment, captureMedusaRefund } from "@useangela/medusa";
 import type { SubscriberArgs, SubscriberConfig } from "@medusajs/framework";
 
-const fi = init({ apiKey: process.env.FIN_INTEGRITY_KEY });
+const fi = init({ apiKey: process.env.ANGELA_KEY });
 
 export default async function paymentHandler({
   event,

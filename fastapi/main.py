@@ -1,21 +1,21 @@
-"""FastAPI example — fin-integrity-fastapi
+"""FastAPI example — angela-fastapi
     pip install -r requirements.txt
-    FIN_INTEGRITY_KEY=... STRIPE_WEBHOOK_SECRET=... uvicorn main:app
+    ANGELA_KEY=... STRIPE_WEBHOOK_SECRET=... uvicorn main:app
 """
 import os
 
 from fastapi import FastAPI
 from pydantic import BaseModel
 
-from fin_integrity_fastapi import (
+from angela_fastapi import (
     create_stripe_webhook_router,
-    finintegrity_lifespan,
+    angela_lifespan,
     get_client,
 )
 
 app = FastAPI(
-    lifespan=finintegrity_lifespan(
-        api_key=os.environ.get("FIN_INTEGRITY_KEY"),
+    lifespan=angela_lifespan(
+        api_key=os.environ.get("ANGELA_KEY"),
         environment="production",
     ),
 )

@@ -1,4 +1,4 @@
-"""Minimal settings showing how to wire fin-integrity-django.
+"""Minimal settings showing how to wire angela-django.
    Merge these keys into your real settings.py."""
 import os
 
@@ -6,13 +6,13 @@ INSTALLED_APPS = [
     "django.contrib.contenttypes",
     "django.contrib.auth",
     # ...your apps...
-    "fin_integrity_django",
+    "angela_django",
     "shop",
 ]
 
 # Initialised automatically on app startup (fail-open).
-FIN_INTEGRITY = {
-    "api_key": os.environ.get("FIN_INTEGRITY_KEY"),
+ANGELA = {
+    "api_key": os.environ.get("ANGELA_KEY"),
     "environment": "production",
 }
 

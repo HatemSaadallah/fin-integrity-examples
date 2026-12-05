@@ -1,5 +1,5 @@
 from django.urls import path
-from fin_integrity_django.views import stripe_webhook
+from angela_django.views import stripe_webhook
 from shop.views import checkout
 
 urlpatterns = [

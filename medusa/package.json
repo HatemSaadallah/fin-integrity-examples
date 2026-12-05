@@ -1,9 +1,9 @@
 {
-  "name": "fin-integrity-example-medusa",
+  "name": "angela-example-medusa",
   "private": true,
   "description": "Drop the subscriber in src/subscribers/ of your Medusa v2 app.",
   "dependencies": {
-    "@fin-integrity/node": "^0.1.0",
-    "@fin-integrity/medusa": "^0.1.0"
+    "@useangela/node": "^0.1.0",
+    "@useangela/medusa": "^0.1.0"
   }
 }

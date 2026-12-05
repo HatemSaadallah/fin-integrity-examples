@@ -1,13 +1,13 @@
-// NestJS example — @fin-integrity/nestjs
+// NestJS example — @useangela/nestjs
 import { Module } from "@nestjs/common";
-import { FinIntegrityModule } from "@fin-integrity/nestjs";
+import { AngelaModule } from "@useangela/nestjs";
 import { CheckoutController } from "./checkout.controller";
 
 @Module({
   imports: [
-    // Global module — inject FinIntegrityClient anywhere without re-importing.
-    FinIntegrityModule.forRoot({
-      apiKey: process.env.FIN_INTEGRITY_KEY,
+    // Global module — inject AngelaClient anywhere without re-importing.
+    AngelaModule.forRoot({
+      apiKey: process.env.ANGELA_KEY,
       environment: "production",
     }),
   ],

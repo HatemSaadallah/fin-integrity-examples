@@ -1,12 +1,12 @@
-"""Plain Python example — fin-integrity
+"""Plain Python example — angela
     pip install -r requirements.txt
-    FIN_INTEGRITY_KEY=fi_sk_... python quickstart.py
+    ANGELA_KEY=ag_sk_... python quickstart.py
 """
 import os
 
-from fin_integrity import init
+from angela import init
 
-fi = init(api_key=os.environ.get("FIN_INTEGRITY_KEY"), environment="development")
+fi = init(api_key=os.environ.get("ANGELA_KEY"), environment="development")
 
 reference = "order_10432"
 

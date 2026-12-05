@@ -1,11 +1,11 @@
-// Express example — @fin-integrity/express
-//   npm install && FIN_INTEGRITY_KEY=... STRIPE_WEBHOOK_SECRET=... node app.js
+// Express example — @useangela/express
+//   npm install && ANGELA_KEY=... STRIPE_WEBHOOK_SECRET=... node app.js
 import express from "express";
 import Stripe from "stripe";
-import { init } from "@fin-integrity/node";
-import { stripeWebhookHandler, flushOnResponse } from "@fin-integrity/express";
+import { init } from "@useangela/node";
+import { stripeWebhookHandler, flushOnResponse } from "@useangela/express";
 
-const fi = init({ apiKey: process.env.FIN_INTEGRITY_KEY });
+const fi = init({ apiKey: process.env.ANGELA_KEY });
 const stripe = new Stripe(process.env.STRIPE_KEY);
 
 const app = express();
